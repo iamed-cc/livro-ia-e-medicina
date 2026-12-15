@@ -12,7 +12,7 @@ Livro do curso IA e Medicina (14 capítulos, edição de outubro de 2026), publi
 
 ### EM PROGRESSO (parado aqui, para retomar)
 - [ ] **Nada em andamento.** A main está limpa e sem capítulo com marcador CONFERIR.
-  - **Como retomar:** `cd ~/Projetos/livro-ia-e-medicina && git status && python3 tools/build.py`
+  - **Como retomar:** na raiz do repositório, `git status && python3 tools/build.py`
 
 ### PROXIMOS PASSOS NA ORDEM
 - [ ] **Revisar as correções recebidas por issue** (a conferir: não consultei as issues nesta rodada). Fonte: README.md, seção Correções. Mudança de texto segue `docs/escrever-um-capitulo.md`.
